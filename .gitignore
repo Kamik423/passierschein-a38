@@ -1,2 +1,4 @@
-__LaTeX-build.nosync
+*build.nosync
+*.log
+*.synctex.gz
 .DS_Store
